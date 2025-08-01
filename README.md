@@ -5,7 +5,7 @@
 📍 Based in Bhopal | Open to relocation
 
 ## 🛠️ Skills
-- 💻 Programming: C, C++, Java, Python
+- 💻 Programming: C, C++, Java
 - 🧠 Data Structures & Algorithms (DSA)
 - 🗄️ Database: MySQL
 - 🌐 Web: HTML, CSS
