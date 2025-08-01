@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Hi, I'm Divyanshi Sahu
 
-<!--
-**DivyanshiSahu1011/DivyanshiSahu1011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year B.Tech Student in Electronics & Communication Engineering  
+💻 Aspiring Software Engineer | Passionate about DSA, Frontend & SQL  
+📍 Based in Bhopal | Open to relocation
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- 💻 Programming: C, C++, Java, Python
+- 🧠 Data Structures & Algorithms (DSA)
+- 🗄️ Database: MySQL
+- 🌐 Web: HTML, CSS
+- ⚙️ Tools: Git, GitHub, VS Code , Intellij IDEA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with Me
+- 📧 Email: divyanshisahu1006@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/divyanshi-sahu-8258382b2/
