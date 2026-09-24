@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Divyanshi Sahu
 
-🎓 Final Year B.Tech Student in Electronics & Communication Engineering  
+🎓 B.Tech graduate in Electronics & Communication Engineering  
 💻 Aspiring Software Engineer | Passionate about DSA, Frontend & SQL  
 📍 Based in Bhopal | Open to relocation
 
